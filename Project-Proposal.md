@@ -26,7 +26,7 @@ The project will follow these stages:
 
 3. **Model Training and Tuning**
    - Train each model on the provided training data.
-   - Use techniques such as grid search and cross-validation to tune model hyperparameters, optimize classification accuracy, and minimize overfitting.
+   - Use techniques such as grid search and cross-validation to tune model hyperparameters, optimize classification accuracy, and minimize over-fitting.
 
 4. **Model Evaluation**
    - Evaluate each model’s performance on the test set and compare it against baseline models.
@@ -53,9 +53,8 @@ The project will follow these stages:
 
 ### Resources
 - **Dataset**: [Java, Python, and Pharo test/train datasets](https://www.google.com/url?q=https%3A%2F%2Fhuggingface.co%2Fdatasets%2FNLBSE%2Fnlbse25-code-comment-classification)
-- **Hardware**: Access to GPU resources for efficient model training.
+- **Notebook**: [Google Colab Notebook](https://colab.research.google.com/drive/1GhpyzTYcRs8SGzOMH3Xb6rLfdFVUBN0P#scrollTo=S5oC0iUlxHzz)
 - **Software**: Libraries like TensorFlow, PyTorch, and Hugging Face’s Sentence Transformers.
-- **Human Resources**: Team members with expertise in NLP, machine learning, and software engineering.
 
 ### Conclusion
 This project aims to develop accurate, efficient multi-label classification models for code comment classification, contributing meaningful advancements to the NLP tools available for software engineering tasks. Through rigorous training, tuning, and evaluation, this project will provide software engineers with practical solutions for managing and prioritizing code comments across Java, Python, and Pharo codebases, ultimately enhancing the efficiency and effectiveness of SE processes.
