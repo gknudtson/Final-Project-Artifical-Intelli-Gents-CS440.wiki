@@ -25,7 +25,6 @@ The project will follow these stages:
        - Transformer Model
        - Convolutional Neural Network (CNN)
        - Ensemble Model
-   - Leverage Sentence Transformers (SetFit) and explore various model architectures and parameters to optimize classification performance.
 
 3. **Model Training and Tuning**
    - Train each model on the provided training data.
