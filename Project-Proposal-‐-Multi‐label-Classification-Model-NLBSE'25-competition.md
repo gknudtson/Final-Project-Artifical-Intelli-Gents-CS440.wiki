@@ -1,10 +1,5 @@
-### Multi-label Classification Model
-Development and Evaluation of Multi-label Classification Models for Code Comment Classification in Java, Python, and Pharo
-
 ### Project Overview
-Natural Language Processing (NLP) has emerged as a powerful tool in software engineering, enabling automated processing and classification of textual artifacts such as issues, code comments, and commit messages. In software engineering (SE), efficient management of such artifacts is crucial for streamlining processes, prioritizing work, and improving overall productivity.
-
-This project proposes to develop, train, and evaluate a set of multi-label classification models for the classification of code comments in three popular programming languages—Java, Python, and Pharo. The models will classify code comments into predefined categories, supporting developers in efficiently managing and prioritizing code annotations. This work will be part of the NLBSE’25 competition, with a goal to surpass baseline models provided by competition organizers.
+This project proposes to develop, train, and evaluate a set of multi-label classification models for the classification of code comments in Java, Python, and Pharo. The models will classify code comments into predefined categories, supporting developers in efficiently managing and prioritizing code annotations. This work will be part of the [NLBSE’25 competition](https://nlbse2025.github.io/tools/), with a goal to surpass baseline models provided by competition organizers.
 
 ### Objectives
 The primary objectives of this project are:
