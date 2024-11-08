@@ -60,4 +60,4 @@ The project will follow these stages:
 - **Software**: Libraries like TensorFlow, PyTorch, and Hugging Face’s Sentence Transformers.
 
 ### Conclusion
-This project aims to develop accurate, efficient multi-label classification models for code comment classification, contributing meaningful advancements to the NLP tools available for software engineering tasks. Through rigorous training, tuning, and evaluation, this project will provide software engineers with practical solutions for managing and prioritizing code comments across Java, Python, and Pharo codebases, ultimately enhancing the efficiency and effectiveness of SE processes.
+This project aims to develop accurate, efficient multi-label classification models for code comment classification. Through rigorous training, tuning, and evaluation, this project will provide software engineers with practical solutions for managing and prioritizing code comments across Java, Python, and Pharo codebases.
