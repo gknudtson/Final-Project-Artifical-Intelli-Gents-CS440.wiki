@@ -53,11 +53,11 @@ The project will follow these stages:
 
 | Task                                   | Timeline        |
 |----------------------------------------|-----------------|
-| Data Pre-Processing                    | 2 weeks        |
-| Model Development                      | 3 weeks        |
-| Model Training and Tuning              | 3 weeks        |
-| Model Evaluation                       | 2 weeks        |
-| Documentation and Final Report         | 2 weeks        |
+| Data Pre-Processing                    | 3 Days          |
+| Model Development                      | 14 Days         |
+| Model Training and Tuning              | 4 Days          |
+| Model Evaluation                       | 2 Days          |
+| Documentation and Final Report         | 5 Days          |
 
 ### Resources
 - **Dataset**: Provided by the competition organizers.
