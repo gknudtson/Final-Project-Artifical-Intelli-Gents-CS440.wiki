@@ -22,6 +22,9 @@ The project will follow these stages:
 
 2. **Model Selection and Development**
    - Build three multi-label classification models, one for each target language (Java, Python, and Pharo).
+       - Transformer Model
+       - Convolutional Neural Network (CNN)
+       - Ensemble Model
    - Leverage Sentence Transformers (SetFit) and explore various model architectures and parameters to optimize classification performance.
 
 3. **Model Training and Tuning**
@@ -30,7 +33,7 @@ The project will follow these stages:
 
 4. **Model Evaluation**
    - Evaluate each model’s performance on the test set and compare it against baseline models.
-   - Metrics for evaluation will include accuracy, precision, recall, F1 score, and multi-label classification-specific metrics.
+   - Metrics for evaluation will include accuracy, precision, recall, and F1 score.
 
 5. **Documentation and Final Report**
    - Compile the model architectures, data pre-processing procedures, tuning strategies, and evaluation results into a 4-5 page paper.
