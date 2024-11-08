@@ -32,6 +32,7 @@ The project will follow these stages:
 5. **Documentation and Final Report**
    - Compile the model architectures, data pre-processing procedures, tuning strategies, and evaluation results into a 4-5 page paper.
    - Submit the paper and ensure reproducibility by providing a link to the project’s code repository, which will include detailed instructions for running the models and replicating results.
+   - Submit models and report to NLBSE workshop
 
 ### Expected Outcomes
 1. A set of multi-label classification models with accuracy levels exceeding the baseline models for each language.
