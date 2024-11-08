@@ -1,7 +1,3 @@
-**Project Proposal: Developing Enhanced Multi-label Classification Models for Code Comment Classification in Software Engineering**
-
----
-
 ### Project Title
 Development and Evaluation of Multi-label Classification Models for Code Comment Classification in Java, Python, and Pharo
 
