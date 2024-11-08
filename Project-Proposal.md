@@ -33,7 +33,7 @@ The project will follow these stages:
    - Metrics for evaluation will include accuracy, precision, recall, F1 score, and multi-label classification-specific metrics.
 
 5. **Documentation and Final Report**
-   - Compile the model architectures, data pre-processing procedures, tuning strategies, and evaluation results into a concise 2-4 page paper.
+   - Compile the model architectures, data pre-processing procedures, tuning strategies, and evaluation results into a 4-5 page paper.
    - Submit the paper and ensure reproducibility by providing a link to the project’s code repository, which will include detailed instructions for running the models and replicating results.
 
 ### Expected Outcomes
