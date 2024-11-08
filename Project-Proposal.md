@@ -13,14 +13,6 @@ The primary objectives of this project are:
 3. **Evaluate model performance** on test datasets and assess classification accuracy and efficiency for each language.
 4. **Document and report findings** in a technical paper, detailing the model architectures, data pre-processing strategies, tuning procedures, and evaluation results.
 
-### Background and Rationale
-Code comments are an integral part of code documentation, providing insights into code logic, decisions, and potential issues. However, managing and categorizing these comments manually can be time-consuming. Automated code comment classification can improve the SE process by:
-- Prioritizing and managing critical code comments,
-- Assisting in assigning comments to relevant categories for efficient handling,
-- Supporting improved code readability and maintenance.
-
-By participating in the NLBSE’25 tool competition, this project aims to advance the state of the art in code comment classification, offering software teams practical tools for managing and prioritizing code comments across multiple languages.
-
 ### Project Scope and Methodology
 The project will follow these stages:
 
