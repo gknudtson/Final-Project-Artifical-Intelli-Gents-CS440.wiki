@@ -60,7 +60,7 @@ The project will follow these stages:
 | Documentation and Final Report         | 5 Days          |
 
 ### Resources
-- **Dataset**: Provided by the competition organizers.
+- **Dataset**: [Java, Python, and Pharo test/train datasets](https://www.google.com/url?q=https%3A%2F%2Fhuggingface.co%2Fdatasets%2FNLBSE%2Fnlbse25-code-comment-classification)
 - **Hardware**: Access to GPU resources for efficient model training.
 - **Software**: Libraries like TensorFlow, PyTorch, and Hugging Face’s Sentence Transformers.
 - **Human Resources**: Team members with expertise in NLP, machine learning, and software engineering.
